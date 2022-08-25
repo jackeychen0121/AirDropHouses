@@ -11,7 +11,7 @@ const Disclaimer = () => {
         <hr className='bg-[#8A8AA0] opacity-50 mb-[15px] lg:mb-[20px]' />
         <div className='text-[16px] md:text-[17px] leading-[23px] xl:text-[18px] xl:leading-[26px] text-white flex flex-col gap-[18px] md:gap-[15px] xl:gap-[20px] pb-[40px] md:pb-[100px] lg:pb-[150px] xl:pb-[200px] 2xl:pb-[300px]'>
           <p>
-            歡迎您光臨「空頭夢想家」(以下簡稱本網站)，任何瀏覽網站的人士，須自行承擔一切風險，本網站不會負責任何因瀏覽或使用本網站而引致之損失。本網站不會作出任何默示的擔保。
+            歡迎您光臨「空投夢想家」(以下簡稱本網站)，任何瀏覽網站的人士，須自行承擔一切風險，本網站不會負責任何因瀏覽或使用本網站而引致之損失。本網站不會作出任何默示的擔保。
           </p>
           <p>
             1.本網站承諾力求網站內容之準確性及完整性，但內容如有錯誤或遺漏，本網站不會承擔任何賠償責任，所有本網站內容，將會隨時更改，而不作另行通知。
