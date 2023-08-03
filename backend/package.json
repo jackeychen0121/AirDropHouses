@@ -8,8 +8,8 @@
   },
   "description": "",
   "scripts": {
-    "dev": "cross-env ENVIRONMENT=development nodemon src/index.js",
-    "start": "cross-env ENVIRONMENT=production node src/index.js",
+    "dev": "node init && cross-env ENVIRONMENT=development nodemon src/index.js",
+    "start": "node init && cross-env ENVIRONMENT=production node src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "upload_image": "node src/api/upload_image.js",
     "calculate_root": "node src/api/calculate_root.js"
